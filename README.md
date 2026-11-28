@@ -43,7 +43,7 @@ Homelab ➡️ [COMING SOON] (Currently Fixing, In need of monitor)
 
   Lazystack techstack planner and maker→
   https://lazystack-showcase.vercel.app
-
+OR https://ian-nwb.github.io/LazyStack
   Centaim Connect→
   https://centaim-connect.onrender.com/
 </details>
