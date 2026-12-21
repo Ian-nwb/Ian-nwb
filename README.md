@@ -50,7 +50,7 @@ OR https://ian-nwb.github.io/LazyStack
   https://centaim-connect.onrender.com/
 </details>
 
-
+<!--
 ### 💻 Tech Stack
 | Category | Tools & Languages |
 | :--- | :--- |
@@ -80,7 +80,7 @@ OR https://ian-nwb.github.io/LazyStack
 | **Runtimes** | `Deno` |
 | **Desktop** | `Tauri` |
 | **UI Components & Styling** | `Shadcn UI`,`Radix UI` |
-
+-->
 
 ---
 
@@ -116,6 +116,7 @@ OR https://ian-nwb.github.io/LazyStack
 - 💼 [LinkedIn](https://www.linkedin.com/in/ian-kenneth-sianghio-601909325)
 
 ---
+<!--
 **Languages**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=go,rust,cs,python,js,ts,html,css,php,java,cpp,bash,kotlin,dart&perline=14" />
@@ -171,7 +172,7 @@ OR https://ian-nwb.github.io/LazyStack
   <img src="https://skillicons.dev/icons?i=wordpress&perline=14" />
 </p>
 
-
+-->
 ---
 
 ### ⚽ Stat Card (Overall)
