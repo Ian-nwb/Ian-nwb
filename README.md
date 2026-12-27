@@ -54,14 +54,17 @@ OR https://ian-nwb.github.io/LazyStack
 <details>
   <summary>My Gamified slops
 
-Off & On Again, a guide to PH careers edition.
+Off & On Again, a guide to PH careers edition. →
 https://on-and-off-again-ph.vercel.app/
 
-Quix: Learn computer science and backend work from zero, without writing code. 
+
+Quix: Learn computer science and backend work from zero, without writing code. →
 https://github.com/Ian-nwb/Quix/releases/tag/v1.0.0
 
-I-NU: Why pay for college??
+
+I-NU: Why pay for college?? BSIT-MWA companion app →
 -- COMING SOON --
+
   
   </summary>
 </details>
