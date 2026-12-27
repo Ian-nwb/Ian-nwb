@@ -52,7 +52,7 @@ OR https://ian-nwb.github.io/LazyStack
 
 
 <details>
-  <summary>My Gamified slops
+  <summary>My Gamified slops </summary>
 
 Off & On Again, a guide to PH careers edition. →
 https://on-and-off-again-ph.vercel.app/
@@ -66,7 +66,7 @@ I-NU: Why pay for college?? BSIT-MWA companion app →
 -- COMING SOON --
 
   
-  </summary>
+  
 </details>
 <!--
 ### 💻 Tech Stack
