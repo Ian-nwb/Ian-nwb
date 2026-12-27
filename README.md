@@ -52,7 +52,7 @@ OR https://ian-nwb.github.io/LazyStack
 
 
 <details>
-  <summary>My Gamified slops </summary>
+  <summary>My Gamified projects </summary>
 
 Off & On Again, a guide to PH careers edition. →
 https://on-and-off-again-ph.vercel.app/
