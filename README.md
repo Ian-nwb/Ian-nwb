@@ -50,6 +50,21 @@ OR https://ian-nwb.github.io/LazyStack
   https://centaim-connect.onrender.com/
 </details>
 
+
+<details>
+  <summary>My Gamified slops
+
+Off & On Again, a guide to PH careers edition.
+https://on-and-off-again-ph.vercel.app/
+
+Quix: Learn computer science and backend work from zero, without writing code. 
+https://github.com/Ian-nwb/Quix/releases/tag/v1.0.0
+
+I-NU: Why pay for college??
+-- COMING SOON --
+  
+  </summary>
+</details>
 <!--
 ### 💻 Tech Stack
 | Category | Tools & Languages |
