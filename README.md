@@ -63,7 +63,10 @@ https://github.com/Ian-nwb/Quix/releases/tag/v1.0.0
 
 
 I-NU: Why pay for college?? BSIT-MWA companion app →
--- COMING SOON --
+https://i-nu-showcase.vercel.app/#trailer || https://i-nu-three.vercel.app/
+
+Nekonalysis: Learn data analysis with a cat. →
+https://ian-nwb.github.io/Nekonalysis/
 
   
   
